@@ -1,0 +1,11 @@
+<h2>{{ titulo }}</h2>
+
+@for(p of productos; track p.idProducto) {
+  {{ p.idProducto }} - {{ p.nombre }} - {{ p.descripcion }} -
+  Stock: {{ p.stock }} - Precio: {{ p.precio }} <br>
+}
+<hr>
+
+<app-productos/>
+
+<router-outlet />

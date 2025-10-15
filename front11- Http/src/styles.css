@@ -1,0 +1,54 @@
+:root {
+  --azul-principal: #05339C;
+  --azul-claro: #e8efff;
+  --texto-oscuro: #1e293b;
+}
+
+/* Título */
+h2 {
+  color: var(--azul-principal);
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Tabla principal */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+/* Encabezado */
+thead {
+  background-color: var(--azul-principal);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Filas */
+tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background-color: var(--azul-claro);
+}
+
+/* Celdas */
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.95rem;
+  color: var(--texto-oscuro);
+}
+
+/* Contenedor */
+.relative {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}/* You can add global styles to this file, and also import other style files */

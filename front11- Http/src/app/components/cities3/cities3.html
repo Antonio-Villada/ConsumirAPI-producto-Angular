@@ -1,0 +1,6 @@
+<h2> {{ titulo }}</h2>
+
+@for(c of cities3.value(); track c.id){
+    {{  c.id }} - {{  c.name }} - {{  c.country }} - Población: {{ c.population }} <br>
+}
+<hr>
